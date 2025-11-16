@@ -1,0 +1,19 @@
+import type { Metadata } from 'next';
+import { Auth0Provider } from '@auth0/nextjs-auth0';
+import './globals.css';
+import { Toaster } from '@/components/ui/sonner';
+export const metadata: Metadata = {
+  title: 'Auth0 Next.js App',
+  description: 'Next.js app with Auth0 authentication',
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        {children}
+        <Toaster position="top-right" />
+      </body>
+    </html>
+  );
+}
